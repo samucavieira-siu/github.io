@@ -1,0 +1,261 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #faf8f3;
+  color: #2c2416;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+a {
+  color: #b85c2a;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Menu de Navegação */
+nav {
+  background-color: #ffffff;
+  border-bottom: 2px solid #ddd8cc;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logonav {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #b85c2a;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: #7a7060;
+  padding: 5px 10px;
+}
+
+.nav-links a.ativo, .nav-links a:hover {
+  background-color: #f4e4d8;
+  color: #b85c2a;
+  border-radius: 4px;
+}
+
+#bot-escuro {
+  background-color: #f0ece1;
+  border: 1px solid #ddd8cc;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #f0ece1;
+  text-align: center;
+  padding: 30px;
+  border-bottom: 1px solid #ddd8cc;
+}
+
+header h1 {
+  margin: 5px 0;
+}
+
+.subtitulo {
+  color: #b85c2a;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/* Conteúdo principal */
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+/* Home */
+.posts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #ddd8cc;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.card-categoria {
+  background-color: #f4e4d8;
+  color: #b85c2a;
+  font-size: 0.8rem;
+  padding: 2px 6px;
+  font-weight: bold;
+}
+
+/* Layout Sobre Mim */
+.about {
+  display: flex;
+  gap: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+table caption {
+  text-align: left;
+  color: #7a7060;
+  margin-bottom: 5px;
+}
+
+th, td {
+  border: 1px solid #ddd8cc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #b85c2a;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f0ece1;
+}
+
+/* rodapé */
+footer {
+  background-color: #f0ece1;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  border-top: 1px solid #ddd8cc;
+}
+
+/* modo escuro */
+body.modo-escuro { 
+  background-color: #222222; 
+  color: #ffffff; 
+
+}
+body.modo-escuro nav, body.modo-escuro .card, body.modo-escuro .estilizado {
+   background-color: #333333;
+    border-color: #444444; 
+}
+
+body.modo-escuro header, body.modo-escuro footer, body.modo-escuro {
+   background-color: #2a2a2a;
+  }
+
+body.modo-escuro .campo label { 
+  color: #cccccc; 
+}
+
+body.modo-escuro .campo input, body.modo-escuro .campo select, body.modo-escuro .campo textarea {
+   background-color: #222222;
+   border-color: #555555; color:
+   #ffffff; 
+}
+
+body.modo-escuro table th {
+ background-color: #8f4420; 
+}
+
+body.modo-escuro table tr:nth-child(even) {
+   background-color: #2a2a2a; 
+}
+
+/* formulário de contato */
+.estilizado {
+  background-color: #ffffff;
+  border: 1px solid #ddd8cc;
+  padding: 30px;
+  border-radius: 6px;
+  max-width: 600px;
+  margin: 0 auto; 
+}
+
+.campo {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #7a7060;
+}
+
+.campo input, .campo select, .campo textarea {
+  padding: 10px;
+  border: 1px solid #ddd8cc;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+}
+
+.estilizado button[type="submit"] {
+  background-color: #b85c2a;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  width: 100%;
+  font-weight: bold;
+}
+
+.estilizado button[type="submit"]:hover {
+  background-color: #9e4f24;
+}
+
+/* sisteminha pra visualizar erro */
+.msg-erro {
+  color: #cc0000;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  display: none; 
+}
+
+/* Quando o campo estiver inválido, muda a borda e mostra o texto */
+.campo-invalido input, .campo-invalido select, .campo-invalido textarea {
+  border-color: #cc0000;
+  background-color: #fff5f5;
+}
+
+.campo-invalido .msg-erro {
+  display: block;
+}
+
+/* estilizar a lista do currículo */
+.experiencias {
+  margin-top: 15px;
+  margin-bottom: 100px;
+  padding-left: 100px; /* Dá o espaço do recuo dos tópicos */
+}
+
+.experiencias li {
+  margin-bottom: 15px; /* Afasta uma experiência da outra */
+  line-height: 1.5;
+}
+.exptitulo {
+  margin-top: 15px;
+  margin-bottom: 10px;
+  padding-left: 100px;
+}

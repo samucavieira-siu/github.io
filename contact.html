@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Acadêmico | Contato</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logonav">Samuel - Blog Acadêmico</a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Sobre Mim</a></li>
+      <li><a href="curriculum.html">Currículo</a></li>
+      <li><a href="receita.html">Receitas</a></li>
+      <li><a href="contact.html" class="ativo">Contato</a></li>
+    </ul>
+
+    <div class="nav-controles">
+        <button id="bot-diminuir" title="Diminuir fonte">A−</button>
+        <button id="bot-aumentar" title="Aumentar fonte">A+</button>
+        <button id="bot-escuro" title="Modo escuro">🌙</button>
+    </div>
+  </nav>
+
+  <header>
+    <p class="subtitulo">Fale comigo</p>
+    <h1>Contato</h1>
+    <p class="descrição">Preencha o formulário abaixo para me enviar uma mensagem.</p>
+  </header>
+
+  <main>
+    <form id="contato" class="estilizado">
+      
+      <div class="campo" id="nome">
+        <label for="campo-nome">Nome Completo:</label>
+        <input type="text" id="campo-nome" name="nome">
+        <span class="msg-erro">O nome precisa de ter pelo menos 3 caracteres.</span>
+      </div>
+
+      <div class="campo" id="email">
+        <label for="campo-email">E-mail:</label>
+        <input type="text" id="campo-email" name="email">
+        <span class="msg-erro">Introduza um e-mail válido (com @ e ponto).</span>
+      </div>
+
+      <div class="campo" id="assunto">
+        <label for="assunto">Assunto:</label>
+        <select id="assunto" name="assunto">
+          <option value="">Selecione uma opção...</option>
+          <option value="sugestao">Sugestão</option>
+          <option value="critica">Crítica / Feedback</option>
+          <option value="outro">Outro assunto</option>
+        </select>
+        <span class="msg-erro">Por favor, selecione um assunto.</span>
+      </div>
+
+      <div class="campo" id="mensagem">
+        <label for="campo-mensagem">Mensagem:</label>
+        <textarea id="campo-mensagem" name="mensagem" rows="5"></textarea>
+        <span class="msg-erro">A mensagem precisa de ter pelo menos 20 caracteres.</span>
+      </div>
+
+      <button type="submit" id="bot-enviar">Enviar Mensagem</button>
+      
+    </form>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por <strong>Samuel Eliabe Vieira</strong></p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
